@@ -1,0 +1,8 @@
+{
+  "name": "Communica Professional Suite",
+  "description": "An all-in-one professional communication and organization dashboard designed to simulate and manage Google Calendar invites, customer reviews, and task delegation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
